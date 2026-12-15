@@ -1,0 +1,13 @@
+interface:
+  display_name: 论文深度解读
+  short_description: 用研究问题和贯穿案例讲透论文，逐项核对原文图表、公式与实验证据
+  default_prompt: 请用 $explain-paper 深度解读这篇论文，围绕核心问题展开，用一个例子讲清方法、图表、公式和实验能支持的结论。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
